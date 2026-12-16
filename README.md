@@ -180,3 +180,17 @@ The resulting recommendations provide a data-driven foundation for improving cus
 ## Skills Demonstrated
 
 Excel | Data Cleaning | MySQL | SQL | Data Analysis | KPI Development | Power BI | Data Visualization | Business Insights | Analytical Thinking
+
+## Dashboard Preview
+
+### 1. Executive Overview
+
+![Executive Overview](screenshots/executive_overview.png)
+
+### 2. SLA Performance
+
+![SLA Performance](screenshots/sla_performance.png)
+
+### 3. Customer Experience & Trends
+
+![Customer Experience & Trends](screenshots/customer_experience.png)
